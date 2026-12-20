@@ -219,3 +219,35 @@ body{
   .logo b{transition:transform .25s ease}
   .logo:hover b{transform:rotate(-7deg) scale(1.06)}
 }
+
+
+/* PATA VISIBLE CYAN + MAGENTA OVERRIDE — placed last to override old theme rules */
+:root{--purple:#ff1493;--cyan:#00d9f5;--line:rgba(69,35,19,.18)}
+/* Brand accents */
+.logo b{background:linear-gradient(135deg,#ff1493 0%,#00d9f5 100%)!important;color:#fff!important}
+.eyebrow,.eyebrow.cyan,.hero-points svg,.place svg,.location svg,.detail svg,.trust svg{color:#00bfdc!important}
+.hero h1 em{background:linear-gradient(90deg,#ff1493,#00d9f5)!important;background-clip:text!important;color:transparent!important}
+.hero-art .r1{border-color:rgba(0,217,245,.8)!important}
+.hero-art .r2{border-color:rgba(255,20,147,.8)!important}
+.gift{background:linear-gradient(135deg,#ff1493,#00d9f5)!important;color:#fff!important;box-shadow:0 18px 55px rgba(255,20,147,.28),0 18px 55px rgba(0,217,245,.25)!important}
+.hero-art label{border-color:#00d9f5!important;box-shadow:0 0 18px rgba(255,20,147,.2)}
+/* Strongly visible quest artwork colours */
+.visual.purple,.modalhero.purple{background:radial-gradient(circle at 50% 55%,#ff5ab5 0%,#ff1493 38%,#59213f 100%)!important}
+.visual.cyan,.modalhero.cyan{background:radial-gradient(circle at 50% 55%,#7af0ff 0%,#00d9f5 42%,#174653 100%)!important}
+.visual.pink,.modalhero.pink{background:radial-gradient(circle at 50% 55%,#ff8acb 0%,#ff1493 45%,#5c1d42 100%)!important}
+.visual.orange,.modalhero.orange{background:radial-gradient(circle at 50% 55%,#8df4ff 0%,#00c6e8 48%,#183c4b 100%)!important}
+.visual.food,.visual.fashion,.visual.social,.visual.community{background:radial-gradient(circle at 50% 55%,#ff9bd4 0%,#ff1493 34%,#00d9f5 100%)!important}
+.visual.tech,.visual.web{background:radial-gradient(circle at 50% 55%,#8cf3ff 0%,#00d9f5 45%,#ff1493 100%)!important}
+.visual>span{font-size:68px!important;filter:drop-shadow(0 12px 12px rgba(30,15,35,.35))!important}
+.visual small,.visual label{border-color:rgba(0,217,245,.8)!important;box-shadow:0 3px 16px rgba(0,0,0,.14)}
+/* Buttons, active filters, progress and reward accents */
+.filters button.selected,.claim{background:linear-gradient(100deg,#ff1493 0%,#00d9f5 100%)!important;border-color:transparent!important;color:#fff!important}
+.outline{border-color:#00cde9!important;box-shadow:inset 0 0 0 1px rgba(255,20,147,.13)}
+.reward strong,.slots b,.cardfoot button,.prize b{color:#e20c86!important}
+.bar i{background:linear-gradient(90deg,#ff1493 0%,#00d9f5 100%)!important}
+.card:hover{border-color:#00cfe9!important;box-shadow:0 18px 42px rgba(69,35,19,.12),0 0 24px rgba(255,20,147,.18)!important}
+.public-note{background:linear-gradient(100deg,#ff1493,#00bcd7)!important;border-color:transparent!important;color:#fff!important}
+.modal{border-color:rgba(0,205,233,.55)!important}
+.requirements{border-color:rgba(255,20,147,.32)!important}
+.requirements a{color:#d80b83!important}
+.seller-form input:focus{border-color:#00cfe9!important;box-shadow:0 0 0 3px rgba(0,207,233,.16)!important}
