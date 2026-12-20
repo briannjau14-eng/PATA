@@ -107,3 +107,115 @@ footer{border-color:rgba(83,49,30,.18);color:#806b59}
 @keyframes pata-float{0%,100%{transform:translateY(0) rotate(-3deg) scale(1)}50%{transform:translateY(-10px) rotate(3deg) scale(1.07)}}
 @keyframes pata-pop{0%,100%{transform:scale(1)}45%{transform:scale(1.2) rotate(8deg)}}
 @media(prefers-reduced-motion:reduce){.visual>span{animation:none}}
+
+
+/* PATA refreshed brand palette: milk cream + chocolate + cyan + magenta */
+:root{
+  --bg:#fff1df;
+  --panel:rgba(255,249,240,.88);
+  --text:#452313;
+  --muted:#806454;
+  --purple:#ed168f;
+  --cyan:#00cfe8;
+  --line:rgba(69,35,19,.16);
+}
+body{
+  background:linear-gradient(145deg,#fff4e7 0%,#f6e4d2 55%,#fff0e1 100%);
+  background-attachment:fixed;
+  color:#452313;
+}
+.logo b{
+  background:linear-gradient(135deg,#ff1596 0%,#00d8ef 100%);
+  color:#452313;
+  box-shadow:0 8px 24px rgba(0,207,232,.22),0 8px 24px rgba(237,22,143,.16);
+}
+.hero{
+  border:1px solid rgba(255,255,255,.32);
+  background:
+    radial-gradient(circle at 82% 45%,rgba(0,207,232,.48),transparent 34%),
+    radial-gradient(circle at 68% 85%,rgba(237,22,143,.5),transparent 38%),
+    linear-gradient(115deg,#3b2014 0%,#572d1c 58%,#3e2118 100%);
+  box-shadow:0 24px 65px rgba(69,35,19,.2),0 0 38px rgba(237,22,143,.12);
+}
+.hero h1 em{
+  background:linear-gradient(90deg,#ff36a7 0%,#00d9f3 100%);
+  background-clip:text;
+  color:transparent;
+}
+.eyebrow,.hero-points svg,.location svg,.detail svg,.trust svg{color:#00bcd7}
+.hero-art .ring{border-color:rgba(0,217,243,.62)}
+.hero-art .r2{border-color:rgba(255,54,167,.62)}
+.gift{
+  background:linear-gradient(145deg,#ff1596,#00cfe8);
+  color:#fff;
+  box-shadow:0 20px 65px rgba(0,207,232,.28),0 12px 42px rgba(237,22,143,.25);
+}
+.hero-art label{
+  background:rgba(255,21,150,.16);
+  border:1px solid rgba(0,217,243,.5);
+  color:#fff4ec;
+}
+.place svg,.location svg,.detail svg,.trust svg{color:#00bcd7}
+.outline{
+  background:#fff8ef;
+  border-color:rgba(0,190,220,.55);
+  color:#452313;
+}
+.filters button.selected{
+  background:linear-gradient(100deg,#ed168f,#00cfe8);
+  border-color:transparent;
+  color:#fff;
+}
+.card{
+  background:rgba(255,250,243,.86);
+  border-color:rgba(69,35,19,.15);
+}
+.card:hover{
+  border-color:rgba(0,190,220,.65);
+  box-shadow:0 18px 42px rgba(69,35,19,.12),0 0 24px rgba(0,207,232,.13);
+}
+.reward strong,.slots b{color:#d91482}
+.bar i{background:linear-gradient(90deg,#ed168f,#00cfe8)}
+.cardfoot button{color:#d91482}
+.visual small,.visual label{
+  background:rgba(69,35,19,.88);
+  border:1px solid rgba(0,217,243,.5);
+  color:#fff4ec;
+}
+.visual.food{background:radial-gradient(circle at 50% 58%,#ffc7e5,#fff1df)}
+.visual.tech{background:radial-gradient(circle at 50% 58%,#b8f4fb,#fff1df)}
+.visual.fashion{background:radial-gradient(circle at 50% 58%,#ffc5e7,#fff1df)}
+.visual.social{background:radial-gradient(circle at 50% 58%,#ffb9df,#b8f4fb 65%,#fff1df)}
+.visual.web{background:radial-gradient(circle at 50% 58%,#a9f2fa,#fff1df)}
+.visual.community{background:radial-gradient(circle at 50% 58%,#ffc7e5,#fff1df)}
+.modalhero.food,.modalhero.tech,.modalhero.fashion,.modalhero.social,.modalhero.web,.modalhero.community{
+  background:radial-gradient(circle at 50% 58%,#ffbde1,#aef3fa 68%,#fff1df);
+  color:#452313;
+}
+.modal{
+  background:linear-gradient(145deg,#fffaf3,#f5e2d0);
+  border-color:rgba(0,190,220,.4);
+}
+.requirements{border-color:rgba(237,22,143,.24)}
+.requirements a{color:#d91482}
+.prize{border-color:rgba(0,190,220,.35)}
+.prize b{color:#d91482}
+.claim{
+  background:linear-gradient(100deg,#ed168f 0%,#00cfe8 100%);
+  color:#fff;
+  box-shadow:0 8px 24px rgba(237,22,143,.2),0 8px 24px rgba(0,207,232,.16);
+}
+.seller-form input:focus{
+  border-color:#00bcd7;
+  box-shadow:0 0 0 3px rgba(0,207,232,.12);
+}
+.public-note{
+  color:#fff;
+  border-color:rgba(0,217,243,.42);
+  background:linear-gradient(100deg,rgba(237,22,143,.88),rgba(0,180,210,.9));
+}
+@media(prefers-reduced-motion:no-preference){
+  .claim:hover{filter:saturate(1.12);transform:translateY(-1px)}
+  .logo b{transition:transform .25s ease}
+  .logo:hover b{transform:rotate(-7deg) scale(1.06)}
+}
