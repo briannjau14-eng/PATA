@@ -93,3 +93,17 @@ footer{border-color:rgba(83,49,30,.18);color:#806b59}
 .requirements h3{color:#402719}.requirements ul{color:#654a36}.requirements small{color:#806b59}.requirements a{color:#5b3926}
 .seller-form label{color:#5b402d}.seller-form input{background:#fffaf3;border-color:#cbb59d;color:#402719}
 .seller-form input:focus{border-color:#765039;box-shadow:0 0 0 3px rgba(118,80,57,.12)}
+
+/* Category-based quest artwork animation */
+.visual>span{display:inline-grid;place-items:center;animation:pata-float 2.8s ease-in-out infinite;transform-origin:center;filter:drop-shadow(0 10px 9px rgba(48,29,18,.18))}
+.visual:hover>span{animation:pata-pop .55s ease-in-out}
+.visual.food{background:radial-gradient(circle at 50% 58%,#e9c99f,#f5ebdd)}
+.visual.tech{background:radial-gradient(circle at 50% 58%,#c8b9a5,#f5ebdd)}
+.visual.fashion{background:radial-gradient(circle at 50% 58%,#ddc8ad,#f5ebdd)}
+.visual.social{background:radial-gradient(circle at 50% 58%,#d8bda5,#f5ebdd)}
+.visual.web{background:radial-gradient(circle at 50% 58%,#cbbda9,#f5ebdd)}
+.visual.community{background:radial-gradient(circle at 50% 58%,#e2c9a9,#f5ebdd)}
+.modalhero.food,.modalhero.tech,.modalhero.fashion,.modalhero.social,.modalhero.web,.modalhero.community{background:radial-gradient(circle at 50% 58%,#e5c7a2,#f5ebdd);color:#4a2b1c}
+@keyframes pata-float{0%,100%{transform:translateY(0) rotate(-3deg) scale(1)}50%{transform:translateY(-10px) rotate(3deg) scale(1.07)}}
+@keyframes pata-pop{0%,100%{transform:scale(1)}45%{transform:scale(1.2) rotate(8deg)}}
+@media(prefers-reduced-motion:reduce){.visual>span{animation:none}}
